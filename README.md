@@ -6,7 +6,7 @@ This project explores sales and profit in the Sample Superstore dataset. The ana
 
 - `Superstore.csv` is the original dataset.
 - `superstore_eda.ipynb` cleans the data, creates charts, and explains the results.
-- `Superstore_cleaned.csv` is created when you run the notebook. It is not stored in Git.
+- `Superstore_cleaned.csv` contains the cleaned data and is included in this repository. Running the notebook creates or updates this file.
 
 ## Run the notebook
 
